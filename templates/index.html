@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ananya Salian – Portfolio</title>
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="{{ url_for('static', filename='styles.css') }}">
+</head>
+<body>
+
+  <button id="themeToggle" class="theme-toggle" aria-label="Toggle theme">🌙</button>
+
+  <header id="home">
+    <nav class="navbar">
+      <a href="#home" class="logo">Ananya Salian</a>
+      <ul class="nav-links">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+    <div class="intro">
+      <h1>Hello, I’m <span>Ananya Salian</span></h1>
+      <p>I’m a model • Aspiring AIML Engineer • Dancer • And a Krishna devotee on a conscious journey.</p>
+      <a href="#projects" class="btn">See My Work</a>
+    </div>
+  </header>
+
+  <section id="about" class="section">
+    <h2>About Me</h2>
+    <p>I stand at the intersection of Movement, Art, and Artificial Intelligence.<br><br>
+       As an AIML Engineering student, I am driven to build innovative solutions, leveraging the technical rigor required for complex problem-solving.<br><br>
+       My background as a Dancer and Model is my competitive edge; it has refined my discipline, visual communication skills, and focus—qualities I apply directly to every project.<br><br>
+       I seek opportunities where creative execution meets technical precision.</p>
+  </section>
+
+  <section id="skills" class="section">
+    <h2>Skills & Expertise</h2>
+    <div class="skills-grid">
+      <div class="skill">
+        <h3>Web & Software Development</h3>
+        <p>HTML • CSS • Java • DBMS • SQL • C • Python • MongoDB</p>
+      </div>
+      <div class="skill">
+        <h3>Modelling & Presentation</h3>
+        <p>Photogenic expression • Camera presence • Versatile in fashion & lifestyle shoots</p>
+      </div>
+      <div class="skill">
+        <h3>Spiritual Growth & Wellness</h3>
+        <p>Balanced lifestyle: wellness, fitness & inner clarity • Growth-oriented mindset & ethical presence</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education" class="section">
+    <h2>Education</h2>
+    <div class="education-grid">
+      <div class="edu-item">
+        <h3>B.E. AIML Engineering</h3>
+        <p>Shri Madhwa Vadiraja Institute of Technology & Management (2023 – Present)</p>
+      </div>
+      <div class="edu-item">
+        <h3>Pre-University – Science Stream</h3>
+        <p>Govinda Dasa College (2021 – 2023)</p>
+      </div>
+      <div class="edu-item">
+        <h3>High School</h3>
+        <p>Shri Narayana Guru English Medium School, Mulky (2012 – 2021)</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects" class="section">
+    <h2>Projects</h2>
+    <div class="projects-grid">
+      <div class="project">
+        <h3>Hotel Management System</h3>
+        <p>A full-stack hotel management system built with Python, Flask and MySQL, augmented by HTML/CSS for the frontend. It streamlines hotel operations such as bookings, guest tracking and staff management – enabling efficient, database-driven workflows from check-in to checkout.</p>
+      </div>
+      <div class="project">
+        <h3>Cybersecurity & Digital Safety for Citizens</h3>
+        <p>Developed a multilingual, lightweight education platform that empowers citizens to understand cyber scams, easily report fraud, and stay protected. At its core is an AI-powered phishing detection engine that instantly analyzes URLs and integrates with Gmail on Google Cloud to auto-label spam vs. safe emails. Through active learning, the system adapts to evolving threats, combining awareness, automation and intelligence into one seamless solution.</p>
+      </div>
+      <div class="project">
+        <h3>Early Warning System for Loan Defaulters</h3>
+        <p>Developed a FinTech solution leveraging Python, XGBoost, Pandas and Scikit-learn to build a robust early-warning model that forecasts potential loan defaults. The system analyzes a wide range of behavioural and financial indicators—such as repayment history, current obligations, credit utilisation and employment trends—to assign risk scores and identify high-risk borrowers before they default. By integrating data-driven insights with proactive decision-making, the project enables lenders to intervene early, reduce non-performing loans and optimise credit portfolios.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="section">
+    <h2>Let’s Connect</h2>
+    <p>If you’d like to collaborate, hire me or just say hello — feel free to reach out.</p>
+    <form action="#" method="post" class="contact-form">
+      <input type="text" name="name" placeholder="Your Name" required>
+      <input type="email" name="email" placeholder="Your Email" required>
+      <textarea name="message" rows="4" placeholder="Your Message" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+    <p class="social-links">
+      <a href="https://www.linkedin.com/in/ananya-salian" target="_blank">LinkedIn</a> •
+      <a href="https://www.instagram.com/ananya_saliann?igsh=dmJ5Y2hnejlnNGlk" target="_blank">Instagram</a>
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2025 Ananya Salian. All rights reserved.</p>
+  </footer>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
